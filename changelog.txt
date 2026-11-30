@@ -1,0 +1,18 @@
+---------------------------------------------------------------------------------------------------
+Version: 0.1.2
+Date: 2026-11-14
+  Changes:
+    - The "Debug: announce newly protected chunks" setting is now off by default.
+---------------------------------------------------------------------------------------------------
+Version: 0.1.1
+Date: 2026-11-09
+  Features:
+    - Added a debug setting that prints a chat message with a map pin when chunks are added to the protected list.
+---------------------------------------------------------------------------------------------------
+Version: 0.1.0
+Date: 2026-11-08
+  Features:
+    - Destroying the last nest in a chunk protects that chunk and nearby empty chunks from enemy expansion.
+    - Settler groups arriving in protected land are turned away; any base built there anyway is removed.
+    - Works on every surface, including pentapods on Gleba.
+    - Commands: /peace-status, /peace-show, /peace-reset (admin).
